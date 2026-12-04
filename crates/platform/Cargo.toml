@@ -17,7 +17,7 @@ libc = "0.2.191"
 # Official Microsoft bindings for new Win32 code (docs/adr/0006); already in
 # the lock file through winit.
 [target."cfg(windows)".dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Devices_Display",
   "Win32_Foundation",
   "Win32_Globalization",
